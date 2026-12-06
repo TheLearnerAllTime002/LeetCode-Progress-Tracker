@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 12 / 150 (8.0%)
+- **Completed:** 13 / 150 (8.7%)
 
 ---
 
@@ -173,7 +173,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [Number of 1 Bits](./Java/Easy/191. Number of 1 Bits/)
 - [x] [Counting Bits](./Java/Easy/338. Counting Bits/)
 - [x] [Reverse Bits](./C++/Easy/190. Reverse Bits/)
-- [ ] Missing Number
+- [x] [Missing Number](./Java/Easy/268. Missing Number/)
 - [x] [Sum of Two Integers](./C++/Medium/371. Sum of Two Integers/)
 - [x] [Reverse Integer](./Java/Medium/7. Reverse Integer/)
 
