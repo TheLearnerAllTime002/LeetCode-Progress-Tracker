@@ -62,7 +62,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [ ] Kth Element of Two Sorted Arrays
 
 ### 📂 Stack & Queue
-- [x] [Valid Parentheses](./C++/Easy/20. Valid Parentheses/)
+- [x] [Valid Parentheses](./Java/Easy/20. Valid Parentheses/)
 - [ ] Next Greater Element I
 - [ ] Next Greater Element II
 - [ ] Largest Rectangle in Histogram

@@ -66,7 +66,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 - [ ] Validate Stack Sequences
 
 ### 📂 Module  2.2: Parentheses & Bracket Patte
-- [x] [Valid Parentheses](./C++/Easy/20. Valid Parentheses/)
+- [x] [Valid Parentheses](./Java/Easy/20. Valid Parentheses/)
 - [ ] Longest Valid Parentheses
 - [ ] Maximum Nesting Depth of the Parentheses
 - [ ] Remove Outermost Parentheses

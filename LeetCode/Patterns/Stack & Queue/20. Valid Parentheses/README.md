@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/valid-parentheses/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-C++-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
 ### 💡 Tags
 String, Stack, Bracket Sequences
 
 ### 🚀 Performance
-- **Runtime:** 0 ms
-- **Memory:** 8.8 MB
+- **Runtime:** N/A
+- **Memory:** 43 MB
 
 ---
 
