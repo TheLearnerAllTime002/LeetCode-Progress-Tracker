@@ -7,8 +7,8 @@ class Solution {
         for(int i = 0; i< arr.length; i++){
             rank.putIfAbsent (arr[i], rank.size()+1);
         } 
-        for(int j = 0; j < ans.length ; j++){
-              ans[j] = rank.get(ans[j]);
+        for(int i = 0; i < ans.length ; i++){
+              ans[i] = rank.get(ans[i]);
         }
         return ans;
     }
