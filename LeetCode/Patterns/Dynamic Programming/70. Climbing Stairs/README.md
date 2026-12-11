@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/climbing-stairs/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-C++-blue)
 
 ### 💡 Tags
 Math, Dynamic Programming, Memoization
 
 ### 🚀 Performance
-- **Runtime:** 0 ms
-- **Memory:** 42.3 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
