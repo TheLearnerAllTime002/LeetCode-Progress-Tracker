@@ -2,18 +2,21 @@ class Solution {
 public:
     void sortColors(vector<int>& nums) {
         int n = nums.size();
-        int low = 0, mid = 0, high = n - 1;
-
-        while (mid <= high) {
-            if (nums[mid] == 0) {
-                swap(nums[low], nums[mid]);
-                mid++;
-                low++;
-            } else if (nums[mid] == 1) {
-                mid++;
-            } else {
-                swap(nums[high], nums[mid]);
-                high--;
+        
+        int i = 0;   //denotes for 0
+        int j = 0;   //denotes for 1
+        int k = n-1; //denotes for 2
+        
+        while ( j <= k) {
+            if(nums[j] == 1) {
+                j++;
+            } else if(nums[j] == 2) {
+                swap(nums[j], nums[k]);
+                k--;
+            } else { //nums[j] == 0
+                swap(nums[j], nums[i]);
+                i++;
+                j++;
             }
         }
     }
