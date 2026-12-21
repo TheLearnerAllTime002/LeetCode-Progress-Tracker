@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 16 / 238 (6.7%)
+- **Completed:** 17 / 238 (7.1%)
 
 ---
 
@@ -91,7 +91,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Contains Duplicate](./Java/Easy/217. Contains Duplicate/)
 - [x] [Single Number](./C++/Easy/136. Single Number/)
 - [ ] Single Element in a Sorted Array
-- [ ] Majority Element
+- [x] [Majority Element](./C++/Easy/Majority Element/)
 - [ ] Majority Element II
 - [ ] Count Nice Pairs
 
