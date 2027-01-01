@@ -8,7 +8,7 @@
 Array, Hash Table, Sorting, Counting, Boyer–Moore Majority Vote Algorithm
 
 ### 🚀 Performance
-- **Runtime:** 15 ms
+- **Runtime:** 2 ms
 - **Memory:** 23.5 MB
 
 ---
